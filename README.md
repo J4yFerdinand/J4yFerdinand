@@ -46,7 +46,7 @@ I'm open to full-time opportunities in web and full-stack development, as well a
 
 **Have an opportunity or project in mind? Let's talk.**
 
-- 📧 [Email me](mailto:fernandotech1498@gmail.com)
+- 📧 [Email me](https://mail.google.com/mail/?view=cm&to=fernandotech1498@gmail.com)
 - 💼 [Connect on LinkedIn](https://www.linkedin.com/in/joferiva/)
 
 ### ⚡ A Little About Me

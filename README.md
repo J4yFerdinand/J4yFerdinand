@@ -34,7 +34,7 @@ Features automated health checks, historical performance metrics, and applicatio
 
 Documenting my projects, technical decisions, challenges, and progress throughout my development journey.
 
-**[Explore my Devlog →](YOUR_DEVLOG_URL)**
+**[Explore my Devlog →](https://github.com/J4yFerdinand/devlog)**
 
 ### 🤝 Let's Connect
 
